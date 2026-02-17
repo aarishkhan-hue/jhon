@@ -1,0 +1,70 @@
+{
+  "collectionName": "components_shared_seos",
+  "info": {
+    "name": "Seo",
+    "icon": "allergies",
+    "displayName": "Seo",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "metaTitle": {
+      "type": "string",
+      "required": true
+    },
+    "metaDescription": {
+      "type": "text",
+      "required": true
+    },
+    "keywords": {
+      "type": "string",
+      "required": false
+    },
+    "canonicalURL": {
+      "type": "string",
+      "required": false
+    },
+    "shareImage": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"]
+    },
+    "ogTitle": {
+      "type": "string",
+      "required": false
+    },
+    "ogDescription": {
+      "type": "text",
+      "required": false
+    },
+    "ogImage": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"]
+    },
+    "twitterTitle": {
+      "type": "string",
+      "required": false
+    },
+    "twitterDescription": {
+      "type": "text",
+      "required": false
+    },
+    "twitterImage": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"]
+    },
+    "robots": {
+      "type": "string",
+      "required": false
+    },
+    "structuredData": {
+      "type": "json",
+      "required": false
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "kind": "collectionType",
+  "collectionName": "categories",
+  "info": {
+    "singularName": "category",
+    "pluralName": "categories",
+    "displayName": "Category",
+    "description": "Organize your content into categories"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": false
+    },
+    "preview": {
+      "enabled": true,
+      "url": "http://localhost:3000/categories/{slug}"
+    }
+  },
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "name"
+    },
+    "description": {
+      "type": "text"
+    },
+    "articles": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::article.article",
+      "mappedBy": "category"
+    },
+    "seo": {
+      "type": "component",
+      "component": "shared.seo",
+      "repeatable": false,
+      "default": {
+        "metaTitle": "Category",
+        "metaDescription": "Browse articles in this category",
+        "keywords": "category, blog, articles",
+        "canonicalURL": "",
+        "shareImage": null,
+        "ogTitle": "Category",
+        "ogDescription": "Browse articles in this category",
+        "ogImage": null,
+        "twitterTitle": "Category",
+        "twitterDescription": "Browse articles in this category",
+        "twitterImage": null,
+        "robots": "index, follow",
+        "structuredData": null
+      }
+    }
+  }
+}
